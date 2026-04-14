@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ミナトヤ運輸株式会社</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+    <div class="logo">ミナトヤ運輸株式会社</div>
+    
+    <input type="checkbox" id="nav-check">
+    
+    <label for="nav-check" class="nav-btn">
+        <span></span>
+        <span></span>
+        <span></span>
+    </label>
+    
+    <ul class="nav-links">
+        <li><a href="#mission">MISSION</a></li>
+        <li><a href="#vision">VISION</a></li>
+        <li><a href="#services">SERVICES</a></li>
+        <li><a href="#products">PLANS</a></li>
+        <li><a href="#company">ABOUT</a></li>
+        <li><a href="contact/contact.html">CONTACT</a></li>
+    </ul>
+</header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-text">テクノロジーで、<br>未来をカタチにする。</h1>
+            <p>MISSION & VISION: 私たちは技術の力で社会課題を解決します。</p>
+        </div>
+    </section>
+
+    <section id="mission" class="container mission-section">
+    <div class="mission-content">
+        <div class="label">MISSION</div>
+        <h2>技術の力で、<br><span>不可能を可能にする。</span></h2>
+        
+        <p class="mission-lead">
+            私たちは、ただコードを書く集団ではありません。<br>
+            複雑な問いにシンプルな解を見つけ出し、新しい「当たり前」を創る変革者です。
+        </p>
+
+        <p class="description">
+            私たちは、複雑な社会課題に対してテクノロジーという武器で立ち向かいます。<br>
+            単なる効率化ではなく、人々の生活に新しい価値をもたらすことが私たちの使命です。
+        </p>
+    </div>
+</section>
+
+    <section id="vision" class="container vision-section">
+    <div class="vision-content">
+        <div class="label">VISION</div>
+        <h2>未来の「当たり前」を、<br><span>今、ここから。</span></h2>
+        
+        <p class="vision-lead">
+            想像できる未来は、すでに実現可能な未来です。<br>
+            私たちは最先端の技術を、誰もが享受できる「日常」へと落とし込みます。
+        </p>
+
+        <p class="description">
+            10年後の世界でスタンダードになっている技術を、私たちは今すぐ形にします。<br>
+            昨日まで不可能だったことを、今日から可能にする。それが私たちのビジョンです。
+        </p>
+    </div>
+</section>
+
+    <section id="services" class="container">
+         <div class="label">SERVICES</div>
+        <div class="grid">
+            <div class="card">
+                <h3>システム開発</h3>
+                <p>最新の技術スタックを用いた受託開発を行います。</p>
+            </div>
+            <div class="card">
+                <h3>DXコンサルティング</h3>
+                <p>企業のデジタル化を戦略からサポートします。</p>
+            </div>
+        </div>
+    </section>
+
+   <section id="products" class="container">
+    <div class="label">PRICING</div>
+
+    <div class="accordion-pricing">
+        <div class="pricing-item">
+            <input type="radio" name="plan" id="plan1" checked>
+            <label class="item-header" for="plan1">
+                <span class="plan-no">01</span>
+                <h3>スターター</h3>
+                <span class="price">¥50,000〜</span>
+                <span class="icon"></span>
+            </label>
+            <div class="item-content">
+                <p>個人事業主や、まずはWebサイトを持ちたい方向けの基本プランです。</p>
+                <ul>
+                    <li>基本機能の提供（5ページまで）</li>
+                    <li>メールサポート（平日のみ）</li>
+                    <li>標準テンプレート使用</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="pricing-item">
+            <input type="radio" name="plan" id="plan2">
+            <label class="item-header" for="plan2">
+                <span class="plan-no">02</span>
+                <h3>ビジネス</h3>
+                <span class="price">¥150,000〜</span>
+                <span class="icon"></span>
+            </label>
+            <div class="item-content">
+                <p>成長中のビジネスに最適な、機能とサポートが充実したプランです。</p>
+                <ul>
+                    <li>全機能解放（ページ無制限）</li>
+                    <li>チャットサポート（24時間対応）</li>
+                    <li>独自ドメイン・SSL設定込</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="pricing-item">
+            <input type="radio" name="plan" id="plan3">
+            <label class="item-header" for="plan3">
+                <span class="plan-no">03</span>
+                <h3>プロフェッショナル</h3>
+                <span class="price">¥300,000〜</span>
+                <span class="icon"></span>
+            </label>
+            <div class="item-content">
+                <p>高度なデータ分析と専任のコンサルティングが必要な企業様向けです。</p>
+                <ul>
+                    <li>カスタムデータ分析レポート</li>
+                    <li>専任カスタマーサクセス担当</li>
+                    <li>API連携サポート</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="pricing-item">
+            <input type="radio" name="plan" id="plan4">
+            <label class="item-header" for="plan4">
+                <span class="plan-no">04</span>
+                <h3>エンタープライズ</h3>
+                <span class="price">ASK</span>
+                <span class="icon"></span>
+            </label>
+            <div class="item-content">
+                <p>大規模なシステム構築、独自のセキュリティ要件に応えます。</p>
+                <ul>
+                    <li>専用サーバー構築・運用</li>
+                    <li>SLA（品質保証）合意</li>
+                    <li>セキュリティ監査対応</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="pricing-item">
+            <input type="radio" name="plan" id="plan5">
+            <label class="item-header" for="plan5">
+                <span class="plan-no">05</span>
+                <h3>パートナー</h3>
+                <span class="price">要相談</span>
+                <span class="icon"></span>
+            </label>
+            <div class="item-content">
+                <p>弊社の技術を基盤とした共同開発や、OEM提供を行います。</p>
+                <ul>
+                    <li>ソースコード開示オプション</li>
+                    <li>共同開発体制の構築</li>
+                    <li>独占販売権のご相談</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <section id="company" class="container company-section">
+        <div class="label">ABOUT</div>
+        
+        <div class="company-card">
+            <div class="info-row">
+                <span class="info-label">会社名</span>
+                <span class="info-value">ミナトヤ運輸株式会社</span>
+            </div>
+            <div class="info-row">
+                <span class="info-label">設立</span>
+                <span class="info-value">0年000月000日</span>
+            </div>
+            <div class="info-row">
+                <span class="info-label">代表者</span>
+                <span class="info-value">代表取締役　嘉川　裕一郎</span>
+            </div>
+            <div class="info-row">
+                <span class="info-label">資本金</span>
+                <span class="info-value">9,950万円</span>
+            </div>
+            <div class="info-row">
+                <span class="info-label">所在地</span>
+                <span class="info-value">福井県越前氏岩内町4-2-5</span>
+            </div>
+            <div class="info-row">
+                <span class="info-label">メールアドレス</span>
+                <span class="info-value">contact@tech-corp.example.com</span>
+            </div>
+            <div class="info-row">
+                <span class="info-label">電話番号</span>
+                <span class="info-value">0778-27-2236</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container cta-section">
+        <div class="cta-content">
+            <h2>LET'S WORK TOGETHER</h2>
+            <p>新しいプロジェクトのご相談や、弊社のサービスに関するご質問など、<br>お気軽にお問い合わせください。</p>
+            <a href="contact/contact.html" class="cta-button">お問い合わせはこちら</a>
+        </div>
+    </section>
+
+    <footer>
+    <div class="footer-content">
+        <div class="footer-info">
+            <a href="#" class="footer-logo">TECH BRAND</a>
+            <p>次世代のテクノロジーで、<br>まだ見ぬ未来をカタチにするクリエイティブ集団です。</p>
+        </div>
+        <div class="footer-links">
+            <div class="footer-column">
+                <h4>PAGES</h4>
+                <ul>
+                    <li><a href="#mission">MISSION</a></li>
+                    <li><a href="#service">SERVICE</a></li>
+                    <li><a href="#pricing">PRICING</a></li>
+                </ul>
+            </div>
+    
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 ミナトヤ運輸株式会社. All rights reserved.</p>
+        <p>PRIVACY POLICY / COOKIE POLICY</p>
+    </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
